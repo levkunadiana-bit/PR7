@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Блокова модель  CSS - пртклад вебсторінки </title>
+    <meta name="description" content="Навчальна сторінка про блокову модель CSS: приклад картки, таблиця про роль HTML і CSS  та галерея фотографій манікюру на CSS Grid.">
+    <meta name="keywords" content="HTML5, CSS, блокова модель, CSS Grid, галерея, манікюр"></mate>
+    <meta name="author" content="Левкун Діана">
+    <meta property="og:title" content="Блокова модель CSS - приклад вебсторінки">
+    <meta property="og:description" content="Прииклад блокової моделі CSS, таблиця про HTML і CSS та галерея манікюру.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="IMG_7312.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="IMG_7312.jpeg" type="image/jpeg">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a class="logo" href="#about">Мій сайт</a>
+            <nav aria-label="Головне мею сайту">
+                <ul>
+                    <li><a href="#about">Про тему</a></li>
+                    <li><a href="#features">Таблиця</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                </ul>
+            </nav>
+            </div>
+    </header>
+    <main id="main-content">
+        <section id="hero">
+        <h1>Блокова модель CSS</h1>
+        </section>
+    <section id="about" class="container">
+        <h2>Про тему</h2>
+        <article class="card">
+            <h3>Як влаштований блок</h3>
+            <p>Блок складається з вмісту, внутрішнього відступу, рамки та зовнішнього відступу.</p>
+        </article>
+        <aside>
+            <h3>Корисна порада</h3>
+            <p>У CSS padding задає відступ  між вмістом і pамкою.</p>
+        </aside>
+    </section>
+    <section id="features" class="card container">
+        <h2>Таблиця</h2>
+        <table>
+            <tr>
+                <th>Назва</th>
+                <th>Опис</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Структура сторінки</td>
+            </tr>  
+            <tr>
+                <td>CSS</td>
+                <td>Оформлення сторінки</td>
+            </tr> 
+        </table>     
+    </section>
+        <section id="gallery" class="card container">
+            <span class="badge">НОВИНКА</span>
+        <h2>Галерея</h2>
+    <div class="gallery">
+        <div class="gallery-item">
+        <img src="IMG_7312.jpeg" alt="Синій  френч у горошок із перлинками в морському стилі">
+        </div>
+        <div class="gallery-item">
+        <img src="IMG_7313.jpeg" alt="Ніжно-рожевий манікюр із блакитними квітами">
+        </div>
+        <div class="gallery-item">
+        <img src="IMG_7314.jpeg" alt="Манікюр на ніжно-рожевій основі з яскраво-червоним дезайном">
+        </div>
+    </div>
+    </section>
+    <section id="feedback" class="container">
+        <h2>Зв'язатися з авторкою</h2>
+        <form action="#" method="POST">
+            <label for="user-name">І'мя</label> 
+            <input type="text" id="user-name" name="user_name" placeholder="Наприклад, Таня" required>
+
+            <label for="user-email">Електрона пошта</label>
+            <input type="email" id="user-email" name="user-email" placeholder="name@example.com" required>
+            <label for="feedback-topic">Тема звернення</label>
+            <select id="feedback-topic" name="topic">
+                <option value="" disabled selected>Оберіть тему</option>
+                <option value="desing">Питання про дизайн манікюру</option>
+                <option value="galery">Відгук про галерею</option>
+                <option value="other">Інше</option>
+            </select> 
+
+            <label for="feedback-message">Ваше повідомлення</label>
+            <textarea id="feedback-message" name="message" rows="4"></textarea>
+            <fieldset>
+                <legend>Чи потрібна вам відповьдь ?</legend>
+
+                <input type="radio" id="reply-email" name="reply" value="email">
+                <label for="reply-email">Так, на електронну пошту</label>
+
+                <input type="radio" id="reply-none" name="reply" value="none">
+                <label for="reply-none">Відповідь не потрібна</label>      
+            </fieldset>
+            <input type="checkbox" id="feedback-consent" name="consent" value="yes" required>
+            <label for="feedback-consent">Я погоджуюсь на обробку введених даних</label>
+        
+            <button type="submit">Надіслати повідомлення</button>
+        </form>
+    </section>
+    </main>
+    <footer>
+        <P>Практична робота №7 - Діана Левкун, 2026</P>
+        <P>Основи web-розробки</P>
+        <p>Зв'язок з авторкою через СДО УКД</p>
+    </footer>
+    <a class="back-to-top" href="#about" aria-label="Повернутися на початок сторінки">&#8593;</a>
+</body>
+</html>

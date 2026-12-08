@@ -1,0 +1,292 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 15px; 
+}
+.card {
+    background-color:#ffffff;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05) ;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+}
+th {
+    background-color: #f0f0f0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+.gallery {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.gallery img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+}
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #333;
+    color: white;
+    font-size: 28px;
+    text-decoration: none;
+    z-index: 1000;
+}
+.back-to-top:hover {
+    background-color: #666;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+body {
+    padding-top: 80px;
+    font-family: Arial, sans-serif;
+}
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+.header-container {
+    max-width: 900px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.site-header a {
+    color: #333;
+    text-decoration: none;
+    padding: 8px;
+}
+.site-header a:hover {
+    background-color: #eee;
+}
+.logo {
+    font-weight: bold;
+}
+section.container {
+    padding: 50px 20px;
+}
+section:nth-of-type(odd) {
+    background-color: white;
+}
+section:nth-of-type(even) {
+    background-color: #f0f0f0;
+}
+h2 {
+    margin-bottom: 20px;
+}
+footer {
+    padding: 30px 80px;
+    text-align: center;
+    background-color: #333;
+    color: white;
+}
+.card {
+    position: relative;
+}
+.badge {
+    position: absolute;
+    top: -10px;
+    right: 15px;
+    background-color: #c0392b;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+aside {
+    background-color: #fcedf1;
+    border-left: 4px solid #a53662;
+    padding: 15px 20px;
+    font-style: italic;
+}
+#feedback form {
+    display: block;
+    box-sizing: border-box;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #f5f2f2;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+}
+#feedback label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+#feedback input[type="text"],
+#feedback input[type="email"],
+#feedback select,
+#feedback textarea {
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font: inherit;
+}
+
+#feedback fieldset {
+    margin: 0 0 16px;
+}
+
+#feedback input[type="radio"] + label,
+#feedback input[type="checkbox"] + label{
+    display: inline;
+}
+
+#feedback button[type="submit"] {
+    display: block;
+    margin-top: 16px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #7a2454;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s;
+} 
+
+#feedback button[type="submit"]:hover {
+    background-color: #57183b;
+}
+#feedback :is(input, select, textarea, button):focus {
+    outline: 2px solid #7a2454;
+    outline-offset: 2px;
+}
+#hero {
+     padding: 32px 20px;
+     background: linear-gradient(135deg, #542043 0%, #7a2454 50%, #a23d73 100%);
+     color: #fff;
+}
+
+#hero h1 {
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+.card {
+    background: radial-gradient(circle at top left, #fff5fa, #f4e2ed);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0,  0.1),
+              0 2px  4px -2px rgba(0, 0, 0, 0.06);
+}
+
+#feedback button[type="submit"] {
+    background-image: linear-gradient(to right, #7a2454, #a23d73);
+    border: none;
+    border-radius: 8px;
+}
+
+#feedback input[type="text"],
+#feedback input[type="email"],
+#feedback textarea {
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    transition: transform 0.4s ease-out;
+}
+
+#gallery .gallery-item img:hover {
+    transform: scale(1.08);
+}
+#gallery .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%,160px), 1fr));
+    gap: 12px;
+}
+
+#gallery .gallery-item img {
+    width: 100%;
+    height: auto;
+}
+header nav a {
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+header nav a:hover {
+    color: #7a2454;
+    text-shadow: 0 0 8px rgba(162, 61, 115, 0.45);
+}
+
+#feedback button[type="submit"],
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#feedback button[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(122, 36, 84, 0.35);
+}
+
+#feedback button[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.015);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+.back-to-top {
+    transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+    background-color: #7a2454;
+}
